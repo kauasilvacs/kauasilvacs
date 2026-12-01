@@ -1,26 +1,15 @@
-# Kauã Silva
+![Kauã Silva — Segurança da Informação, GRC, privacidade e cloud](assets/capa-profissional.svg)
 
-**Estagiário de Segurança da Informação · GRC e privacidade**
+**AWS Certified Cloud Practitioner** · **GitHub Foundations**  
+Aluno da **Escola da Nuvem** e graduando em Análise e Desenvolvimento de Sistemas.
 
-No estágio, ajudo a mapear os sistemas, fornecedores e processos da empresa para apoiar a gestão de riscos e as demandas de privacidade relacionadas à LGPD. Curso Análise e Desenvolvimento de Sistemas e sou aluno da Escola da Nuvem, onde aprofundo meus estudos em computação em nuvem.
+## Atuação
 
-[LinkedIn](https://www.linkedin.com/in/kauasilvacs/) · [Portfólio no GitHub](https://github.com/kauasilvacs/Portifolio)
+Sou estagiário de Segurança da Informação. Mapeio sistemas, fornecedores e processos para apoiar a gestão de riscos e as demandas de privacidade relacionadas à LGPD. Estudo segurança em ambientes AWS, administração Linux e automação com Python e Bash.
 
-## Certificações
+## Projetos
 
-- **AWS Certified Cloud Practitioner** — Amazon Web Services
-- **GitHub Foundations** — GitHub
+- **[Portfólio profissional](https://github.com/kauasilvacs/Portifolio)** — Minha trajetória em segurança da informação e os projetos que desenvolvi, reunidos em um site em HTML, CSS e JavaScript.
+- **[Clima.Org](https://github.com/kauasilvacs/Clima)** — Aplicação que consulta a WeatherAPI por cidade ou geolocalização e apresenta a previsão das próximas 24 horas.
 
-## Projetos selecionados
-
-### [Clima.Org](https://github.com/kauasilvacs/Clima)
-
-Aplicação em JavaScript que consulta a WeatherAPI e exibe a previsão das próximas 24 horas. A busca funciona por cidade ou pela localização do navegador. O repositório documenta o caminho da consulta, da entrada do usuário à exibição dos dados.
-
-### [Portfólio profissional](https://github.com/kauasilvacs/Portifolio)
-
-Site que reúne minha experiência em segurança da informação, formação e projetos. Construí a interface com HTML, CSS e JavaScript, com filtros por tecnologia e suporte a temas claro e escuro.
-
-## Estudos atuais
-
-Segurança em ambientes AWS, administração de sistemas Linux e automação com Python e Bash.
+[Conecte-se comigo no LinkedIn](https://www.linkedin.com/in/kauasilvacs/)
