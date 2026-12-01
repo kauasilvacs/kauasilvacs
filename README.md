@@ -1,15 +1,95 @@
-![Kauã Silva — Segurança da Informação, GRC, privacidade e cloud](assets/capa-profissional.svg)
+<div align="center">
 
-**AWS Certified Cloud Practitioner** · **GitHub Foundations**  
-Aluno da **Escola da Nuvem** e graduando em Análise e Desenvolvimento de Sistemas.
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=230&color=0:0f172a,100:2563eb&text=Kauã%20Silva&fontSize=46&fontColor=ffffff&animation=fadeIn"/>
 
-## Atuação
+# 👋 Olá, eu sou o Kauã Silva
 
-Sou estagiário de Segurança da Informação. Mapeio sistemas, fornecedores e processos para apoiar a gestão de riscos e as demandas de privacidade relacionadas à LGPD. Estudo segurança em ambientes AWS, administração Linux e automação com Python e Bash.
+### 🔐 Information Security Intern • ☁️ Cloud • 🐧 Linux • 🌐 Infrastructure
 
-## Projetos
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1200&color=3B82F6&center=true&vCenter=true&width=800&lines=Information+Security+Intern;Cybersecurity+Student;Linux+%7C+AWS+%7C+Infrastructure;Infrastructure+%26+Monitoring;Always+Learning+New+Technologies"/>
 
-- **[Portfólio profissional](https://github.com/kauasilvacs/Portifolio)** — Minha trajetória em segurança da informação e os projetos que desenvolvi, reunidos em um site em HTML, CSS e JavaScript.
-- **[Clima.Org](https://github.com/kauasilvacs/Clima)** — Aplicação que consulta a WeatherAPI por cidade ou geolocalização e apresenta a previsão das próximas 24 horas.
+<img src="https://komarev.com/ghpvc/?username=kauasilvacs&style=for-the-badge&color=2563EB"/>
 
-[Conecte-se comigo no LinkedIn](https://www.linkedin.com/in/kauasilvacs/)
+</div>
+
+---
+
+# 🚀 Sobre mim
+
+Sou **Estagiário de Segurança da Informação**, apaixonado por infraestrutura, Linux e Cloud Computing.
+
+Atualmente curso **Análise e Desenvolvimento de Sistemas** e busco evoluir constantemente em Segurança da Informação, Automação e Monitoramento de Ambientes.
+
+---
+
+# 💻 Tech Stack
+
+<div align="center">
+
+<img src="https://skillicons.dev/icons?i=linux,aws,docker,bash,python,git,github,mysql,vscode"/>
+
+</div>
+
+---
+
+# 📚 Atualmente estudando
+
+- 🔐 Segurança da Informação
+- ☁️ AWS Cloud
+- 🐧 Linux Administration
+- 🌐 Redes de Computadores
+- 📊 Grafana
+- 📈 Zabbix
+- 🐍 Python
+- 🐳 Docker
+
+---
+
+# 🎯 Objetivos
+
+- 🔹 Cloud Security
+- 🔹 Linux Administration
+- 🔹 Blue Team
+- 🔹 DevSecOps
+- 🔹 Automação com Python e Bash
+
+---
+
+# 📂 Projetos em desenvolvimento
+
+🚧 Em breve você encontrará projetos relacionados a:
+
+- 🔐 Segurança da Informação
+- ☁️ AWS Labs
+- 🐧 Linux Labs
+- 🐍 Python Automation
+- 🐳 Docker
+- 📊 Grafana
+- 📈 Zabbix
+- 🌐 Redes
+
+---
+
+# 📫 Contato
+
+<div align="center">
+
+<a href="https://linkedin.com/in/kauasilvacs">
+<img src="https://skillicons.dev/icons?i=linkedin"/>
+</a>
+
+<a href="mailto:kauavinicioscs@gmail.com">
+<img src="https://skillicons.dev/icons?i=gmail"/>
+</a>
+
+</div>
+
+---
+
+<div align="center">
+
+> *"Keep learning. Keep building. Keep securing."* 🔐
+
+</div>
+
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=120&section=footer&color=0:2563eb,100:0f172a"/>
