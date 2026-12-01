@@ -1,9 +1,0 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="960" height="304" viewBox="0 0 960 304" role="img" aria-labelledby="name desc">
-<title id="name">Kauã Silva</title><desc id="desc">Segurança da Informação. GRC, privacidade e computação em nuvem.</desc>
-<defs><pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse"><path d="M24 0H0V24" fill="none" stroke="#adc0b2" stroke-opacity=".13"/></pattern></defs>
-<rect width="960" height="304" fill="#142e2c"/><rect x="636" width="324" height="304" fill="url(#grid)"/>
-<g fill="none" stroke="#90b9a8" stroke-width="1.6">
-<path d="m790 36 104 56-104 56-104-56z"/><path d="m686 120 104 56 104-56m-208 28 104 56 104-56m-208 28 104 56 104-56m-208 28 104 56 104-56"/>
-<path stroke-dasharray="3 6" d="M686 92v112m208-112v112M790 148v112"/></g>
-<path d="M42 46h38" stroke="#d8eaa3" stroke-width="4"/>
-<g font-family="Arial, Helvetica, sans-serif"><text x="42" y="104" fill="#c0d6c7" font-size="22" letter-spacing="2">SEGURANÇA DA INFORMAÇÃO</text><text x="38" y="191" fill="#faf8ee" font-family="Georgia, serif" font-size="86">Kauã Silva</text><text x="43" y="250" fill="#d8eaa3" font-size="25">GRC · Privacidade · Cloud</text></g></svg>
